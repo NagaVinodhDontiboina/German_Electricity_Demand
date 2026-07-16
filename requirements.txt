@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+statsmodels
+scikit-learn
+holidays
+requests
+joblib
+tensorflow
